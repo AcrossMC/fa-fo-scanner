@@ -582,6 +582,11 @@
 "i": "Rental & Leasing Services",
 "s": "Industrials"
 },
+"BAIN.PA": {
+"c": "Monaco",
+"i": "Resorts & Casinos",
+"s": "Consumer Cyclical"
+},
 "BB.PA": {
 "c": "?",
 "i": "",
@@ -1624,6 +1629,11 @@
 "c": "France",
 "i": "Drug Manufacturers - General",
 "s": "Healthcare"
+},
+"SAVE.PA": {
+"c": "France",
+"i": "Packaged Foods",
+"s": "Consumer Defensive"
 },
 "SCHP.PA": {
 "c": "France",

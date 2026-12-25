@@ -332,6 +332,11 @@
 "i": "Utilities - Renewable",
 "s": "Utilities"
 },
+"ALFPC.PA": {
+"c": "France",
+"i": "Recreational Vehicles",
+"s": "Consumer Cyclical"
+},
 "ALGIL.PA": {
 "c": "France",
 "i": "Packaging & Containers",
@@ -391,6 +396,11 @@
 "c": "France",
 "i": "Agricultural Inputs",
 "s": "Basic Materials"
+},
+"ALMKT.PA": {
+"c": "France",
+"i": "Medical Devices",
+"s": "Healthcare"
 },
 "ALNOV.PA": {
 "i": "Diagnostics & Research",

@@ -612,6 +612,11 @@
 "i": "",
 "s": ""
 },
+"BGO.PA": {
+"c": "France",
+"i": "Conglomerates",
+"s": "Industrials"
+},
 "BIM.PA": {
 "c": "France",
 "i": "Diagnostics & Research",
@@ -785,6 +790,11 @@
 "c": "France",
 "i": "Banks - Regional",
 "s": "Financial Services"
+},
+"CRI.PA": {
+"c": "France",
+"i": "Conglomerates",
+"s": "Industrials"
 },
 "CRUDP.PA": {
 "c": "?",

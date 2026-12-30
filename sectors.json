@@ -637,6 +637,11 @@
 "i": "Banks - Regional",
 "s": "Financial Services"
 },
+"BOI.PA": {
+"c": "France",
+"i": "Drug Manufacturers - Specialty & Generic",
+"s": "Healthcare"
+},
 "BOL.PA": {
 "c": "France",
 "i": "Entertainment",
@@ -1393,6 +1398,11 @@
 "c": "?",
 "i": "",
 "s": ""
+},
+"LOCAL.PA": {
+"c": "France",
+"i": "Advertising Agencies",
+"s": "Communication Services"
 },
 "LOIL.PA": {
 "c": "?",
